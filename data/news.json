@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:20:41.865Z",
+  "generatedAt": "2026-12-03T17:09:42.819Z",
   "sources": [
     {
       "id": "titck-duyuru",
@@ -83,11 +83,11 @@
       "name": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
       "homepage": "https://www.istanbuleczaciodasi.org.tr/",
-      "status": "error",
-      "error": "This operation was aborted",
-      "itemCount": 0,
+      "status": "ok",
+      "error": null,
+      "itemCount": 12,
       "discoveredFeedUrl": null,
-      "matchedTemplate": null
+      "matchedTemplate": "oto-keşif"
     },
     {
       "id": "izmir-eczaci-odasi",
@@ -173,7 +173,7 @@
       "homepage": "https://www.antalyaeo.org.tr/",
       "status": "ok",
       "error": null,
-      "itemCount": 24,
+      "itemCount": 25,
       "discoveredFeedUrl": null,
       "matchedTemplate": "oto-keşif"
     },
@@ -491,7 +491,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.edirneeo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.edirneeo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -502,7 +502,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.kirklarelieo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.kirklarelieo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -535,7 +535,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.mardineczaciodasi.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.mardineczaciodasi.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -546,7 +546,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.batmaneczaciodasi.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.batmaneczaciodasi.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -557,7 +557,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.corumeo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.corumeo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -579,7 +579,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.amasyaeo.org.tr/",
       "status": "error",
-      "error": "HTTP 403",
+      "error": "fetch failed: Connect Timeout Error (attempted addresses: 172.67.154.11:443, timeout: 10000ms)",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -601,7 +601,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.yozgateo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.yozgateo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -623,7 +623,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.adiyamaneo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.adiyamaneo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -634,7 +634,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.nevsehireo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.nevsehireo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -656,7 +656,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.burdureo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.burdureo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -667,7 +667,7 @@
       "category": "teb-odalar",
       "homepage": "https://www.agrieo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: www.agrieo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -678,7 +678,7 @@
       "category": "teb-odalar",
       "homepage": "https://erzincaneo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: erzincaneo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -689,7 +689,7 @@
       "category": "teb-odalar",
       "homepage": "https://sirnakeo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: sirnakeo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -700,7 +700,7 @@
       "category": "teb-odalar",
       "homepage": "https://siirteo.org.tr/",
       "status": "error",
-      "error": "fetch failed: Connect Timeout Error (attempted address: siirteo.org.tr:443, timeout: 10000ms)",
+      "error": "HTTP 403",
       "itemCount": 0,
       "discoveredFeedUrl": null,
       "matchedTemplate": null
@@ -715,7 +715,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-12-02T12:58:16.148Z"
     },
     {
@@ -741,6 +741,61 @@
       "firstSeenAt": "2026-09-26T16:00:14.017Z"
     },
     {
+      "id": "e076ed88316586a4",
+      "title": "Bedeli Ödenecek İlaçlar",
+      "link": "https://www.eczacininsesi.com/haber/bedeli-odenecek-ilaclar-20261203-122133.html",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "f16a67232643ead3",
+      "title": "Seçtiğin Yoğunlukta Yaşa",
+      "link": "https://www.eczacininsesi.com/haber/sectigin-yogunlukta-yasa-20261203-165448.html",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "f61a2d368101760a",
+      "title": "İlaç Endüstrisi İşverenler Sendikası Ziyaret Edildi",
+      "link": "https://www.teb.org.tr/news/77db6b96-ce68-406d-a27e-def1f67bbd90/ilac-endustrisi-isverenler-sendikasi-ziyaret-edildi",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "teb",
+      "sourceName": "Türk Eczacıları Birliği",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
+      "firstSeenAt": "2026-12-03T17:04:50.294Z"
+    },
+    {
+      "id": "1928c90a913d4f35",
+      "title": "MESLEKTAŞLARIMIZA ÖZEL POS CİHAZI AVANTAJLARI",
+      "link": "https://www.teb.org.tr/news/44aa9dc5-1dbe-4120-a42a-3b0d41713d5b/meslektaslarimiza-ozel-pos-cihazi-avantajlari",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "teb",
+      "sourceName": "Türk Eczacıları Birliği",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
+      "firstSeenAt": "2026-12-03T17:04:50.294Z"
+    },
+    {
+      "id": "a5faa8bf04868b71",
+      "title": "Hacettepe Üniversitesi Eczacılık Fakültesi 2026-2027 Akademik Yılı Beyaz Önlük Giyme Töreni",
+      "link": "https://www.teb.org.tr/news/38c47af3-b8f5-4cbd-8a5c-1709d930224f/hacettepe-universitesi-eczacilik-fakultesi-2026-2027-akademik-yili-beyaz-onluk-giyme-toreni",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "source": "teb",
+      "sourceName": "Türk Eczacıları Birliği",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
+      "firstSeenAt": "2026-12-03T17:04:50.294Z"
+    },
+    {
       "id": "1167569692e32d8f",
       "title": "Rekabet Kurumu Ziyareti",
       "link": "https://www.teb.org.tr/news/34d27b8c-debf-4b03-ae0e-5bc5fd7738b0/rekabet-kurumu-ziyareti",
@@ -748,7 +803,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-02T12:57:18.698Z"
     },
     {
@@ -759,7 +814,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-02T12:57:18.698Z"
     },
     {
@@ -770,7 +825,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-02T12:57:18.698Z"
     },
     {
@@ -781,8 +836,52 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-02T12:57:21.859Z"
+    },
+    {
+      "id": "16ffbeef0436e7cd",
+      "title": "ECZAKDER Birliğimizi Ziyaret Etti",
+      "link": "https://www.teb.org.tr/news/0d48eed9-7b89-4823-b03e-5185ba5c8bf3/eczakder-birligimizi-ziyaret-etti",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "source": "teb",
+      "sourceName": "Türk Eczacıları Birliği",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
+      "firstSeenAt": "2026-12-03T17:04:50.294Z"
+    },
+    {
+      "id": "16f3a53f672f9c30",
+      "title": "Yardımcı Eczacı Duyurusu",
+      "link": "https://www.eczacininsesi.com/haber/yardimci-eczaci-duyurusu-20261202-165624.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "4c398eadc9a41034",
+      "title": "İstanbul Merkez Komutanlığı Lojistik Şube Müdürlüğü Reçetelerini Karşılamak İsteyen Eczacılarımızın Dikkatine",
+      "link": "https://www.istanbuleczaciodasi.org.tr/?page=icerikler&id=16177",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "source": "istanbul-eczaci-odasi",
+      "sourceName": "İstanbul Eczacı Odası",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
+      "firstSeenAt": "2026-12-03T17:04:57.955Z"
+    },
+    {
+      "id": "1b11629b77ef540d",
+      "title": "İlçeler Kasım 2026 Dönemi SGK Fatura Paketleri Toplama Tarihleri Hakkında",
+      "link": "https://www.antalyaeo.org.tr/tr/m/odadan-haberler/ilceler-kasim-2026-donemi-sgk-fatura-paketleri-toplama-tarihleri-hakkinda.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "source": "antalya-eczaci-odasi",
+      "sourceName": "Antalya Eczacı Odası",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
+      "firstSeenAt": "2026-12-03T17:05:39.798Z"
     },
     {
       "id": "d3da70ee86e93687",
@@ -792,7 +891,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-12-01T15:00:02.531Z"
     },
     {
@@ -803,7 +902,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-12-01T15:00:02.531Z"
     },
     {
@@ -814,7 +913,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-01T14:54:15.269Z",
       "alsoFrom": [
         {
@@ -839,7 +938,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-01T14:54:15.269Z"
     },
     {
@@ -850,7 +949,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-12-01T14:54:22.024Z"
     },
     {
@@ -861,7 +960,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-12-01T14:54:30.772Z"
     },
     {
@@ -872,8 +971,19 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-12-02T12:57:18.698Z"
+    },
+    {
+      "id": "62dab67db5c12111",
+      "title": "Kasım 2026 Dönemi SGK Fatura Teslim İşlemleri Hakkında",
+      "link": "https://www.antalyaeo.org.tr/tr/m/odadan-haberler/kasim-2026-donemi-sgk-fatura-teslim-islemleri-hakkinda.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "source": "antalya-eczaci-odasi",
+      "sourceName": "Antalya Eczacı Odası",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
+      "firstSeenAt": "2026-12-03T17:05:39.798Z"
     },
     {
       "id": "0e872e81d12bebe9",
@@ -883,7 +993,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-30T06:52:22.527Z"
     },
     {
@@ -894,7 +1004,7 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-11-30T22:05:25.151Z"
     },
     {
@@ -905,9 +1015,13 @@
       "source": "teb",
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:18.698Z",
+      "fetchedAt": "2026-12-03T17:04:50.294Z",
       "firstSeenAt": "2026-11-30T22:05:25.151Z",
       "alsoFrom": [
+        {
+          "sourceName": "İstanbul Eczacı Odası",
+          "link": "https://www.istanbuleczaciodasi.org.tr/?page=icerikler&id=16171"
+        },
         {
           "sourceName": "Konya Eczacı Odası",
           "link": "https://www.keo.org.tr/sayfa/titck-baskanliginin-klozapin-iceren-ilaclar-hakkinda-bildirimi"
@@ -915,6 +1029,10 @@
         {
           "sourceName": "Antalya Eczacı Odası",
           "link": "https://www.antalyaeo.org.tr/tr/m/turk-eczacilari-birligi/titck-baskanliginin-klozapin-iceren-ilaclar-hakkinda-bildirimi.html"
+        },
+        {
+          "sourceName": "Ankara Eczacı Odası",
+          "link": "https://www.aeo.org.tr/klozapin-iceren-ilaclar-hakkinda"
         }
       ]
     },
@@ -926,7 +1044,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-30T22:05:32.504Z"
     },
     {
@@ -937,7 +1055,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-11-28T15:45:27.101Z",
       "alsoFrom": []
     },
@@ -949,7 +1067,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-27T07:17:54.779Z"
     },
     {
@@ -971,7 +1089,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-27T18:44:50.835Z"
     },
     {
@@ -1014,7 +1132,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-27T18:44:14.049Z"
     },
     {
@@ -1025,7 +1143,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-27T18:44:14.049Z"
     },
     {
@@ -1036,7 +1154,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-27T18:44:14.049Z"
     },
     {
@@ -1058,7 +1176,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-11-26T12:05:29.752Z"
     },
     {
@@ -1106,6 +1224,10 @@
       "firstSeenAt": "2026-11-26T21:23:48.643Z",
       "alsoFrom": [
         {
+          "sourceName": "İstanbul Eczacı Odası",
+          "link": "https://www.istanbuleczaciodasi.org.tr/?page=icerikler&id=16167"
+        },
+        {
           "sourceName": "Antalya Eczacı Odası",
           "link": "https://www.antalyaeo.org.tr/tr/m/turk-eczacilari-birligi/t-c-adalet-bakanligi-ceza-ve-tevkifevleri-genel-mudurlugu-ile-birligimiz-arasinda-2026-yili-protokolu-imzalandi.html"
         },
@@ -1124,7 +1246,13 @@
       "sourceName": "Türk Eczacıları Birliği",
       "category": "teb-odalar",
       "fetchedAt": "2026-12-01T14:54:15.270Z",
-      "firstSeenAt": "2026-11-26T21:23:48.643Z"
+      "firstSeenAt": "2026-11-26T21:23:48.643Z",
+      "alsoFrom": [
+        {
+          "sourceName": "İstanbul Eczacı Odası",
+          "link": "https://www.istanbuleczaciodasi.org.tr/?page=icerikler&id=16168"
+        }
+      ]
     },
     {
       "id": "eea5cba985293c5e",
@@ -1134,7 +1262,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -1145,7 +1273,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-11-25T17:01:12.989Z"
     },
     {
@@ -1244,7 +1372,7 @@
       "source": "istanbul-eczaci-odasi",
       "sourceName": "İstanbul Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-01T14:54:22.024Z",
+      "fetchedAt": "2026-12-03T17:04:57.955Z",
       "firstSeenAt": "2026-11-20T19:43:31.736Z"
     },
     {
@@ -1269,6 +1397,10 @@
       "fetchedAt": "2026-11-27T07:17:11.203Z",
       "firstSeenAt": "2026-11-19T11:15:48.073Z",
       "alsoFrom": [
+        {
+          "sourceName": "İstanbul Eczacı Odası",
+          "link": "https://www.istanbuleczaciodasi.org.tr/?page=icerikler&id=16155"
+        },
         {
           "sourceName": "Antalya Eczacı Odası",
           "link": "https://www.antalyaeo.org.tr/tr/m/turk-eczacilari-birligi/eczaci-yerlestirme-sistemi-eys-2026-yili-3-donem-yerlestirme-sonuclari-hakkinda.html"
@@ -1316,7 +1448,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-18T11:17:30.460Z"
     },
     {
@@ -1371,7 +1503,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-18T20:08:11.456Z"
     },
     {
@@ -1459,7 +1591,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-11-16T10:51:09.038Z"
     },
     {
@@ -1470,7 +1602,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-11-16T22:15:46.211Z",
       "alsoFrom": []
     },
@@ -1505,7 +1637,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -1611,7 +1743,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-11-12T17:30:51.758Z"
     },
     {
@@ -1677,7 +1809,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-12T17:25:46.261Z"
     },
     {
@@ -1688,7 +1820,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-12T17:25:46.261Z"
     },
     {
@@ -1699,7 +1831,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -1738,7 +1870,7 @@
       "source": "ordu-eczaci-odasi",
       "sourceName": "Ordu Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:59:06.531Z",
+      "fetchedAt": "2026-12-03T17:06:47.708Z",
       "firstSeenAt": "2026-11-10T16:56:50.048Z"
     },
     {
@@ -1749,7 +1881,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-11-10T17:23:51.332Z"
     },
     {
@@ -1771,7 +1903,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -1782,7 +1914,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -1919,7 +2051,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-06T19:01:31.259Z"
     },
     {
@@ -2178,7 +2310,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-03T13:48:29.453Z"
     },
     {
@@ -2189,7 +2321,7 @@
       "source": "antalya-eczaci-odasi",
       "sourceName": "Antalya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:16.148Z",
+      "fetchedAt": "2026-12-03T17:05:39.798Z",
       "firstSeenAt": "2026-11-03T13:48:29.453Z"
     },
     {
@@ -2200,7 +2332,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -2293,10 +2425,6 @@
         {
           "sourceName": "Konya Eczacı Odası",
           "link": "https://www.keo.org.tr/sayfa/sosyal-guvenlik-kurumu-ile-birligimiz-arasinda-ilac-temin-protokolu-revizyonu-imzalandi-553694"
-        },
-        {
-          "sourceName": "Antalya Eczacı Odası",
-          "link": "https://www.antalyaeo.org.tr/tr/m/turk-eczacilari-birligi/sosyal-guvenlik-kurumu-ile-birligimiz-arasinda-ilac-temin-protokolu-revizyonu-imzalandi.html"
         }
       ]
     },
@@ -2369,7 +2497,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-10-28T12:34:43.166Z",
       "alsoFrom": []
     },
@@ -2623,7 +2751,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-10-21T11:54:06.995Z",
       "alsoFrom": []
     },
@@ -2857,7 +2985,7 @@
       "source": "usak-eczaci-odasi",
       "sourceName": "Uşak Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:07:51.526Z",
+      "fetchedAt": "2026-12-03T17:08:22.151Z",
       "firstSeenAt": "2026-12-02T13:07:51.526Z"
     },
     {
@@ -7887,7 +8015,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.296Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -19353,7 +19481,7 @@
       "source": "konya-eczaci-odasi",
       "sourceName": "Konya Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:51.297Z",
+      "fetchedAt": "2026-12-03T17:05:10.240Z",
       "firstSeenAt": "2026-11-29T17:28:42.912Z"
     },
     {
@@ -26408,6 +26536,50 @@
       "firstSeenAt": "2026-09-04T20:31:17.332Z"
     },
     {
+      "id": "08066fe6f5a44175",
+      "title": "Eczanenizin Yeni Asistanı",
+      "link": "https://www.eczacininsesi.com/haber/eczanenizin-yeni-asistani.html",
+      "publishedAt": null,
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "e369f27afbcad712",
+      "title": "İngiltere’de Eczacıların Yetkileri Genişliyor",
+      "link": "https://www.eczacininsesi.com/haber/ingiltere-de-eczacilarin-yetkileri-genisliyor.html",
+      "publishedAt": null,
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "69a6ccf55d4fc1d9",
+      "title": "Güncel Bilimsel Bulgular Ne Söylüyor?",
+      "link": "https://www.eczacininsesi.com/haber/guncel-bilimsel-bulgular-ne-soyluyor.html",
+      "publishedAt": null,
+      "source": "eczacinin-sesi",
+      "sourceName": "Eczacının Sesi",
+      "category": "sektor",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
+      "firstSeenAt": "2026-12-03T17:04:54.042Z"
+    },
+    {
+      "id": "7d17486415607a6e",
+      "title": "Hacettepe Üniversitesi Eczacılık Fakültesi 2026-2027 Akademik Yılı Beyaz Önlük Giyme Töreni Gerçekleştirildi",
+      "link": "https://www.aeo.org.tr/hacettepe-universitesi-eczacilik-fakultesi-2026-2027-akademik-yili-beyaz-onluk-giyme-toreni-gerceklestirildi",
+      "publishedAt": null,
+      "source": "ankara-eczaci-odasi",
+      "sourceName": "Ankara Eczacı Odası",
+      "category": "teb-odalar",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
+      "firstSeenAt": "2026-12-03T17:04:53.114Z"
+    },
+    {
       "id": "26217687242ef79b",
       "title": "Bir Matematik Sorusunu Çözerken Beynimizde Neler Oluyor?",
       "link": "https://www.eczacininsesi.com/haber/bir-matematik-sorusunu-cozerken-beynimizde-neler-oluyor.html",
@@ -26415,7 +26587,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-02T12:57:21.859Z"
     },
     {
@@ -26426,7 +26598,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-02T12:57:21.859Z"
     },
     {
@@ -26448,7 +26620,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-01T14:54:18.940Z"
     },
     {
@@ -26459,7 +26631,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-01T14:54:18.940Z"
     },
     {
@@ -26470,7 +26642,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-01T14:54:18.940Z"
     },
     {
@@ -26481,7 +26653,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-01T14:54:18.940Z"
     },
     {
@@ -26492,7 +26664,7 @@
       "source": "eczacinin-sesi",
       "sourceName": "Eczacının Sesi",
       "category": "sektor",
-      "fetchedAt": "2026-12-02T12:57:21.859Z",
+      "fetchedAt": "2026-12-03T17:04:54.042Z",
       "firstSeenAt": "2026-12-01T14:54:18.940Z"
     },
     {
@@ -26503,7 +26675,7 @@
       "source": "ankara-eczaci-odasi",
       "sourceName": "Ankara Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:20.738Z",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
       "firstSeenAt": "2026-12-01T14:54:17.460Z"
     },
     {
@@ -26514,7 +26686,7 @@
       "source": "ankara-eczaci-odasi",
       "sourceName": "Ankara Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:20.738Z",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
       "firstSeenAt": "2026-12-01T14:54:17.460Z"
     },
     {
@@ -26547,7 +26719,7 @@
       "source": "ankara-eczaci-odasi",
       "sourceName": "Ankara Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:20.738Z",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
       "firstSeenAt": "2026-11-30T22:05:27.493Z"
     },
     {
@@ -26602,7 +26774,7 @@
       "source": "ankara-eczaci-odasi",
       "sourceName": "Ankara Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:20.739Z",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
       "firstSeenAt": "2026-11-27T18:44:07.882Z"
     },
     {
@@ -26613,7 +26785,7 @@
       "source": "ankara-eczaci-odasi",
       "sourceName": "Ankara Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:57:20.739Z",
+      "fetchedAt": "2026-12-03T17:04:53.114Z",
       "firstSeenAt": "2026-11-27T18:44:07.882Z"
     },
     {
@@ -26844,7 +27016,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-11-19T11:43:44.819Z"
     },
     {
@@ -26855,7 +27027,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-11-19T11:43:44.819Z"
     },
     {
@@ -27075,7 +27247,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-11-16T21:44:56.053Z"
     },
     {
@@ -28428,7 +28600,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28439,7 +28611,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28450,7 +28622,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28461,7 +28633,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28472,7 +28644,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28483,7 +28655,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28494,7 +28666,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28505,7 +28677,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28516,7 +28688,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28527,7 +28699,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28538,7 +28710,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28549,7 +28721,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28560,7 +28732,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28571,7 +28743,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28582,7 +28754,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28593,7 +28765,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28604,7 +28776,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28615,7 +28787,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -28626,7 +28798,7 @@
       "source": "karaman-eczaci-odasi",
       "sourceName": "Karaman Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:09:38.336Z",
+      "fetchedAt": "2026-12-03T17:08:51.770Z",
       "firstSeenAt": "2026-10-14T14:57:52.981Z"
     },
     {
@@ -31486,7 +31658,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -31497,7 +31669,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -31508,7 +31680,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -31519,7 +31691,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -31530,7 +31702,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -31541,7 +31713,7 @@
       "source": "gaziantep-eczaci-odasi",
       "sourceName": "Gaziantep Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T12:58:04.424Z",
+      "fetchedAt": "2026-12-03T17:05:26.766Z",
       "firstSeenAt": "2026-08-05T16:13:17.091Z"
     },
     {
@@ -32454,7 +32626,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32465,7 +32637,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32476,7 +32648,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32487,7 +32659,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32498,7 +32670,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32509,7 +32681,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -32520,7 +32692,7 @@
       "source": "tokat-eczaci-odasi",
       "sourceName": "Tokat Eczacı Odası",
       "category": "teb-odalar",
-      "fetchedAt": "2026-12-02T13:02:59.124Z",
+      "fetchedAt": "2026-12-03T17:08:00.513Z",
       "firstSeenAt": "2026-07-28T21:23:47.535Z"
     },
     {
@@ -33070,7 +33242,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33081,7 +33253,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33092,7 +33264,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33103,7 +33275,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33114,7 +33286,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33125,7 +33297,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33136,7 +33308,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33147,7 +33319,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33158,7 +33330,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33169,7 +33341,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.071Z"
     },
     {
@@ -33180,7 +33352,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.070Z"
     },
     {
@@ -33191,7 +33363,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.070Z"
     },
     {
@@ -33202,7 +33374,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.070Z"
     },
     {
@@ -33213,7 +33385,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.070Z"
     },
     {
@@ -33224,7 +33396,7 @@
       "source": "saglik-bakanligi",
       "sourceName": "T.C. Sağlık Bakanlığı - Basın Duyuruları",
       "category": "resmi-kurumlar",
-      "fetchedAt": "2026-12-02T12:57:16.736Z",
+      "fetchedAt": "2026-12-03T17:04:48.425Z",
       "firstSeenAt": "2026-07-28T21:20:32.070Z"
     },
     {
@@ -33869,61 +34041,6 @@
       "category": "teb-odalar",
       "fetchedAt": "2026-09-22T16:31:24.346Z",
       "firstSeenAt": "2026-07-26T18:17:15.891Z"
-    },
-    {
-      "id": "f235700861f2ff24",
-      "title": "ODAMIZ VE RONY BREW HOUSE ARASINDA YAPILAN ANLAŞMA",
-      "link": "https://www.eskisehireo.org.tr/duyuru/odamiz-ve-rony-brew-house-arasinda-yapilan-anlasma-66866",
-      "publishedAt": null,
-      "source": "eskisehir-eczaci-odasi",
-      "sourceName": "Eskişehir Eczacı Odası",
-      "category": "teb-odalar",
-      "fetchedAt": "2026-09-30T00:07:15.592Z",
-      "firstSeenAt": "2026-07-26T18:17:15.891Z"
-    },
-    {
-      "id": "e22187ed8ed79724",
-      "title": "ODAMIZ VE ANADOLU HASTANESİ ARASINDA YAPILAN ANLAŞMA HAKKINDA",
-      "link": "https://www.eskisehireo.org.tr/duyuru/odamiz-ve-anadolu-hastanesi-arasinda-yapilan-anlasma-hakkinda-66729",
-      "publishedAt": null,
-      "source": "eskisehir-eczaci-odasi",
-      "sourceName": "Eskişehir Eczacı Odası",
-      "category": "teb-odalar",
-      "fetchedAt": "2026-09-25T03:58:42.856Z",
-      "firstSeenAt": "2026-07-26T18:17:15.891Z"
-    },
-    {
-      "id": "5f722e550a75ffd7",
-      "title": "BUGÜN NÖBETÇİ ECZANELER",
-      "link": "https://www.zeo.org.tr/nobetci-eczaneler",
-      "publishedAt": null,
-      "source": "zonguldak-eczaci-odasi",
-      "sourceName": "Zonguldak Eczacı Odası",
-      "category": "teb-odalar",
-      "fetchedAt": "2026-10-13T05:57:58.994Z",
-      "firstSeenAt": "2026-07-25T20:48:04.687Z"
-    },
-    {
-      "id": "fa04c070eac1c1d4",
-      "title": "ESKİŞEHİR NÖBETÇİ ECZANELER",
-      "link": "https://www.eskisehireo.org.tr/eskisehir-nobetci-eczaneler",
-      "publishedAt": null,
-      "source": "eskisehir-eczaci-odasi",
-      "sourceName": "Eskişehir Eczacı Odası",
-      "category": "teb-odalar",
-      "fetchedAt": "2026-10-01T04:46:33.067Z",
-      "firstSeenAt": "2026-07-25T20:47:20.865Z"
-    },
-    {
-      "id": "6c4a4a992d0a7a3d",
-      "title": "BİLECİK NÖBETÇİ ECZANELER",
-      "link": "https://www.eskisehireo.org.tr/bilecik-nobetci-eczaneler",
-      "publishedAt": null,
-      "source": "eskisehir-eczaci-odasi",
-      "sourceName": "Eskişehir Eczacı Odası",
-      "category": "teb-odalar",
-      "fetchedAt": "2026-10-01T04:46:33.067Z",
-      "firstSeenAt": "2026-07-25T20:47:20.865Z"
     }
   ]
 }
